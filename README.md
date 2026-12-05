@@ -27,7 +27,7 @@ Runs in the browser and as a desktop app (Tauri, Windows / macOS / Linux).
 
 Desktop installers for Windows are on the
 **[latest release](https://github.com/JDamour/forge-studio/releases/latest)**:
-`Forge Studio_x.y.z_x64-setup.exe` (NSIS) or `Forge Studio_x.y.z_x64_en-US.msi`.
+`Forge-Studio_x.y.z_x64-setup.exe` (NSIS) or `Forge-Studio_x.y.z_x64_en-US.msi`.
 For macOS and Linux, build from source with `npm run desktop:build`.
 
 ## Features
