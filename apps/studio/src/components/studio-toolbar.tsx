@@ -32,7 +32,7 @@ export function StudioToolbar({ right }: { right?: ReactNode }) {
         <span className="h-7 w-7 rounded-lg bg-gradient-to-br from-purple-500 to-cyan-400 flex items-center justify-center shadow-lg shadow-purple-500/20">
           <Hammer className="h-4 w-4 text-white" />
         </span>
-        <span className="hidden lg:block leading-none">
+        <span className="hidden 2xl:block leading-none">
           <span className="block text-[13px] font-bold">Forge Studio</span>
           <span className="block text-[9px] uppercase tracking-[0.18em] st-faint">Studio</span>
         </span>
@@ -40,7 +40,7 @@ export function StudioToolbar({ right }: { right?: ReactNode }) {
 
       {/* Target URL picker */}
       <form
-        className="flex items-center gap-1 min-w-0 flex-[3] max-w-[520px]"
+        className="flex items-center gap-1 min-w-[180px] flex-1 max-w-[560px]"
         onSubmit={e => {
           e.preventDefault();
           s.openLab(draft);
@@ -49,7 +49,7 @@ export function StudioToolbar({ right }: { right?: ReactNode }) {
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
             <button type="button" className="st-btn st-btn-outline shrink-0" title="Choose the three.js app to edit">
-              <Globe className="h-3.5 w-3.5" /> Target <ChevronDown className="h-3 w-3" />
+              <Globe className="h-3.5 w-3.5" /> <span className="hidden 2xl:inline">Target</span> <ChevronDown className="h-3 w-3" />
             </button>
           </DropdownMenuTrigger>
           <DropdownMenuContent align="start" className="w-80">
@@ -155,10 +155,8 @@ export function StudioToolbar({ right }: { right?: ReactNode }) {
         </ToolButton>
       </div>
 
-      <div className="flex-1" />
-
       {/* History */}
-      <div className="flex items-center">
+      <div className="flex items-center ml-auto">
         <ToolButton title={s.historyState.undoLabel ? `Undo ${s.historyState.undoLabel} (Ctrl+Z)` : "Undo (Ctrl+Z)"} disabled={!s.historyState.canUndo} onClick={s.undo}>
           <Undo2 className="h-3.5 w-3.5" />
         </ToolButton>

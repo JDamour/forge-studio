@@ -26,7 +26,7 @@ export function StudioShell() {
       <div className="studio-root h-[100dvh] w-screen flex flex-col overflow-hidden text-[13px]" data-theme={controller.theme}>
         <StudioToolbar
           right={
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-1.5 min-w-0">
               <ExportDialog />
               <PatchMenu />
             </div>

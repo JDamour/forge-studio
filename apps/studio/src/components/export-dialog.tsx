@@ -131,7 +131,7 @@ export function ExportDialog() {
     <Dialog.Root open={open} onOpenChange={setOpen}>
       <Dialog.Trigger asChild>
         <button type="button" className="st-btn !h-7" title="Export or import patches">
-          <Download className="h-3.5 w-3.5" /> Export
+          <Download className="h-3.5 w-3.5" /> <span className="hidden 2xl:inline">Export</span>
         </button>
       </Dialog.Trigger>
       <Dialog.Portal>

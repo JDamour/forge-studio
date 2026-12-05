@@ -11,7 +11,7 @@ Runs in the browser and as a desktop app (Tauri, Windows / macOS / Linux).
 [![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa.svg)](https://github.com/sponsors/JDamour)
 [![Release](https://img.shields.io/github/v/release/JDamour/forge-studio)](https://github.com/JDamour/forge-studio/releases/latest)
 
-![Forge Studio editing a lab scene: starter apparatus on a bench, move gizmo and transform inspector](docs/screenshots/editor.png)
+![Forge Studio demo: adding starter models to a lab bench, moving a flask with the gizmo, restyling its material, switching to the Dark Cyber environment and entering Playtest](docs/screenshots/demo.gif)
 
 <table>
   <tr>

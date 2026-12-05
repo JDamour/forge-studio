@@ -55,7 +55,8 @@ export function StudioViewport() {
       )}
       {s.status === "connected" && s.mode === "edit" && (
         <div className="absolute bottom-3 right-3 text-[10px] text-white/55 bg-black/60 backdrop-blur rounded-lg px-2.5 py-1.5 border border-white/10 pointer-events-none hidden md:block">
-          Drop .glb / .gltf / .obj / .fbx / .hdr / .exr here · Orbit: drag · Pan: right-drag · Shift+click: parent
+          <span className="2xl:hidden">Drop models here · Orbit: drag · Pan: right-drag</span>
+          <span className="hidden 2xl:inline">Drop .glb / .gltf / .obj / .fbx / .hdr / .exr here · Orbit: drag · Pan: right-drag · Shift+click: parent</span>
         </div>
       )}
       {s.mode === "playtest" && s.status === "connected" && (

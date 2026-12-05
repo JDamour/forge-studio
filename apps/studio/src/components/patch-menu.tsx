@@ -115,9 +115,9 @@ export function PatchMenu({ extra }: { extra?: ReactNode }) {
   };
 
   return (
-    <div className="flex items-center gap-1.5">
+    <div className="flex items-center gap-1.5 min-w-0">
       <input
-        className="st-input !h-7 w-40 text-xs"
+        className="st-input !h-7 !w-32 2xl:!w-40 min-w-[6rem] text-xs"
         value={name}
         onChange={e => setName(e.target.value)}
         onBlur={() => name.trim() && name !== s.manifest.name && s.commit("Rename patch", m => void (m.name = name.trim()))}
