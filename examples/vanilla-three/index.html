@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery — Forge Studio example app</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1018; font-family: system-ui, sans-serif; }
+      #app { position: fixed; inset: 0; }
+      .hud { position: fixed; left: 16px; top: 14px; color: #e2e8f0; background: rgba(2,6,23,.6); backdrop-filter: blur(6px); padding: 10px 14px; border-radius: 12px; font-size: 13px; }
+      .hud b { color: #67e8f9; }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div class="hud" data-studio-hud="info"><b>Gallery</b> — a plain three.js app using <code>@forge-studio/sdk</code>. Click a pedestal.</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "name": "forge-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Forge Studio — a visual scene editor for any live three.js / WebGL app (web + Tauri desktop).",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @forge-studio/studio",
+    "dev:example": "npm run dev -w @forge-studio/example-vanilla",
+    "dev:all": "node tools/dev-all.mjs",
+    "build": "npm run build -w @forge-studio/sdk && npm run build -w @forge-studio/studio && npm run build -w @forge-studio/example-vanilla",
+    "typecheck": "tsc -p packages/sdk && tsc -p apps/studio && tsc -p examples/vanilla-three",
+    "test": "vitest run",
+    "attach": "node packages/sdk/bin/forge-attach.mjs",
+    "desktop:dev": "npm run tauri -w @forge-studio/studio -- dev",
+    "desktop:build": "npm run tauri -w @forge-studio/studio -- build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JDamour/forge-studio.git"
+  },
+  "homepage": "https://github.com/JDamour/forge-studio#readme",
+  "funding": "https://github.com/sponsors/JDamour"
+}

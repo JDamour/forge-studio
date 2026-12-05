@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-lib/
+*.tsbuildinfo
+.vite/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+# Tauri
+apps/studio/src-tauri/target/
+apps/studio/src-tauri/gen/schemas/
+# Patches written by the dev disk API are opt-in per project
+apps/studio/public/studio-patches/
