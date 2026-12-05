@@ -1,5 +1,5 @@
 /**
- * ChemLab Scene Studio (Forge Studio) — shared contracts.
+ * Forge Studio — shared contracts.
  *
  * Everything here is plain serializable data (no Three.js runtime imports) so it
  * can be used by the Studio shell, the in-iframe runtime, the dev disk API and

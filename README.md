@@ -9,6 +9,26 @@ Runs in the browser and as a desktop app (Tauri, Windows / macOS / Linux).
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-cyan.svg)](LICENSE)
 [![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa.svg)](https://github.com/sponsors/JDamour)
+[![Release](https://img.shields.io/github/v/release/JDamour/forge-studio)](https://github.com/JDamour/forge-studio/releases/latest)
+
+![Forge Studio editing a lab scene: starter apparatus on a bench, move gizmo and transform inspector](docs/screenshots/editor.png)
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/environment.png" alt="Dark Cyber environment preset with neon lights, fog and the Env inspector"><br><sub><b>Environment presets</b>: lighting, sky, fog and tone mapping in one click</sub></td>
+    <td width="50%"><img src="docs/screenshots/materials.png" alt="Editing the material of an object in a plain three.js gallery app"><br><sub><b>Any three.js app</b>: select its objects and edit PBR materials live</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/screenshots/export.png" alt="Export dialog with patch JSON, ZIP bundle, GLB, save-to-project and TypeScript output"><br><sub><b>Export</b>: patch JSON, portable ZIP, full <code>.glb</code>, save into your project, or generated TypeScript</sub></td>
+  </tr>
+</table>
+
+## Download
+
+Desktop installers for Windows are on the
+**[latest release](https://github.com/JDamour/forge-studio/releases/latest)**:
+`Forge Studio_x.y.z_x64-setup.exe` (NSIS) or `Forge Studio_x.y.z_x64_en-US.msi`.
+For macOS and Linux, build from source with `npm run desktop:build`.
 
 ## Features
 
