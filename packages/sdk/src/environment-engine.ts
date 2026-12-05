@@ -18,9 +18,9 @@
  */
 
 import * as THREE from "three";
-import type { StudioSceneHandles } from "./bridge";
-import { CUSTOM_LIGHT_ID, INTERNAL, PICK_KEY, markInternal } from "./scene-index";
-import type { EnvironmentPatch, LightConfig, LightingPatch, ToneMappingId } from "./types";
+import type { StudioSceneHandles } from "./bridge.js";
+import { CUSTOM_LIGHT_ID, INTERNAL, PICK_KEY, markInternal } from "./scene-index.js";
+import type { EnvironmentPatch, LightConfig, LightingPatch, ToneMappingId } from "./types.js";
 
 const TONE_MAPPINGS: Record<ToneMappingId, THREE.ToneMapping> = {
   ACESFilmic: THREE.ACESFilmicToneMapping,

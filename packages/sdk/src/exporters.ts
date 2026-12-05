@@ -10,10 +10,10 @@
  */
 
 import { strFromU8, strToU8, unzipSync, zipSync, type Zippable } from "fflate";
-import { assetExtension, parseManifestJson, serializeManifest } from "./manifest";
-import { ACCENT_STRIPE_TARGETS, ROOM_SURFACE_TARGETS } from "./environment-presets";
-import { starterKindOf } from "./starter-apparatus";
-import type { AssetRecord, ScenePatchManifest } from "./types";
+import { assetExtension, parseManifestJson, serializeManifest } from "./manifest.js";
+import { ACCENT_STRIPE_TARGETS, ROOM_SURFACE_TARGETS } from "./environment-presets.js";
+import { starterKindOf } from "./starter-apparatus.js";
+import type { AssetRecord, ScenePatchManifest } from "./types.js";
 
 export function slugify(name: string): string {
   return (
@@ -133,7 +133,7 @@ export function generatePatchTypeScript(m: ScenePatchManifest, options: { assetB
  */
 
 import * as THREE from "three";
-${usesFiles || usesStarter ? `import { normalizeModel, parseModel } from "./model-loader";\n` : ""}import type { EnvironmentPatch, InteractableBinding, LightingPatch, MaterialOverride, RoomSurfaceId, TransformData, WaypointPatch } from "./types";
+${usesFiles || usesStarter ? `import { normalizeModel, parseModel } from "./model-loader.js";\n` : ""}import type { EnvironmentPatch, InteractableBinding, LightingPatch, MaterialOverride, RoomSurfaceId, TransformData, WaypointPatch } from "./types.js";
 type LightConfig = LightingPatch["lights"][number];
 
 const ASSET_BASE_URL = ${json(base)};

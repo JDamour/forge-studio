@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { Copy, Crosshair, Lock, LockOpen, Magnet, RotateCcw, Trash2 } from "lucide-react";
-import type { CustomApparatusNode, TransformData, Vec3 } from "@forge-studio/sdk/types";
+import type { CustomApparatusNode, TransformData, Vec3 } from "forge-studio-sdk/types";
 import { EmptyState, Row, Section, TextRow, ToggleRow, Vec3Input } from "./inspector-fields";
 import { useStudio } from "./studio-controller";
 

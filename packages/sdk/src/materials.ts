@@ -8,7 +8,7 @@
  */
 
 import * as THREE from "three";
-import type { MaterialOverride } from "./types";
+import type { MaterialOverride } from "./types.js";
 
 type AnyMaterial = THREE.Material & {
   color?: THREE.Color;

@@ -1,7 +1,7 @@
 
 import { Crosshair, Eye, MapPin, Plus, RotateCcw, Trash2 } from "lucide-react";
-import { diffWaypoints, makeId } from "@forge-studio/sdk/manifest";
-import type { Vec3, WaypointPatch } from "@forge-studio/sdk/types";
+import { diffWaypoints, makeId } from "forge-studio-sdk/manifest";
+import type { Vec3, WaypointPatch } from "forge-studio-sdk/types";
 import { cn } from "@/lib/utils";
 import { EmptyState, Row, Section, TextRow, Vec3Input } from "./inspector-fields";
 import { useStudio } from "./studio-controller";

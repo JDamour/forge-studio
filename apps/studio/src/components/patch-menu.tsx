@@ -2,9 +2,9 @@
 import { useCallback, useEffect, useState, type ReactNode } from "react";
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { ChevronDown, Copy, ExternalLink, FilePlus2, FolderOpen, Save, Trash2 } from "lucide-react";
-import { createEmptyManifest } from "@forge-studio/sdk/manifest";
-import { deletePatch, isIndexedDbAvailable, listPatches, savePatch } from "@forge-studio/sdk/storage";
-import type { ScenePatchManifest } from "@forge-studio/sdk/types";
+import { createEmptyManifest } from "forge-studio-sdk/manifest";
+import { deletePatch, isIndexedDbAvailable, listPatches, savePatch } from "forge-studio-sdk/storage";
+import type { ScenePatchManifest } from "forge-studio-sdk/types";
 import { cn } from "@/lib/utils";
 import { targetKey, useStudio } from "./studio-controller";
 

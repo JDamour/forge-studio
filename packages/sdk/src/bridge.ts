@@ -26,7 +26,7 @@ import {
   type RequestMap,
   type StudioToLabMessages,
   type StudioToLabRequests,
-} from "./types";
+} from "./types.js";
 
 // ─── Transport ───────────────────────────────────────────────────────────────
 
@@ -397,7 +397,7 @@ export function registerStudioBridge(options: RegisterStudioBridgeOptions): () =
     handles: { ...options.handles, interactables: options.handles.interactables ?? [] },
     managedInteractables: !options.handles.interactables,
   };
-  import("./runtime-controller")
+  import("./runtime-controller.js")
     .then(mod => {
       if (disposed) return;
       cleanup = mod.startStudioRuntime(resolved, flags);
@@ -414,8 +414,8 @@ export function registerStudioBridge(options: RegisterStudioBridgeOptions): () =
 }
 
 /** Copyable snippet shown when a page does not answer the Studio handshake. */
-export const EXTERNAL_SDK_SNIPPET = `// npm i @forge-studio/sdk three   (or copy packages/sdk/src into your app)
-import { registerStudioBridge } from "@forge-studio/sdk";
+export const EXTERNAL_SDK_SNIPPET = `// npm i forge-studio-sdk three   (or copy packages/sdk/src into your app)
+import { registerStudioBridge } from "forge-studio-sdk";
 
 // After you create your THREE.Scene / camera / renderer:
 const stopStudio = registerStudioBridge({

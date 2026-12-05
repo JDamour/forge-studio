@@ -54,7 +54,7 @@ export function createAttachProxy(options) {
       res.setHeader("cache-control", "no-store");
       if (!existsSync(attachFile)) {
         res.statusCode = 503;
-        res.end(`console.error("[Forge Studio] attach script not built — run: npm run build:attach -w @forge-studio/sdk");`);
+        res.end(`console.error("[Forge Studio] attach script not built — run: npm run build:attach -w forge-studio-sdk");`);
         return;
       }
       res.end(readFileSync(attachFile));

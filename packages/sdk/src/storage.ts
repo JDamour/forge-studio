@@ -9,7 +9,7 @@
  * import during SSR; they only touch `indexedDB` when called in the browser.
  */
 
-import type { AssetRecord, ScenePatchManifest } from "./types";
+import type { AssetRecord, ScenePatchManifest } from "./types.js";
 
 export const STUDIO_DB_NAME = "forge-studio-v1";
 const DB_VERSION = 1;

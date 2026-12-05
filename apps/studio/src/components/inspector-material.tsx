@@ -1,6 +1,6 @@
 
 import { RotateCcw } from "lucide-react";
-import type { MaterialOverride } from "@forge-studio/sdk/types";
+import type { MaterialOverride } from "forge-studio-sdk/types";
 import { ColorRow, EmptyState, NumberInput, Row, Section, SelectRow, SliderRow, ToggleRow } from "./inspector-fields";
 import { useStudio } from "./studio-controller";
 

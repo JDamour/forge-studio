@@ -8,15 +8,15 @@
  */
 
 import * as THREE from "three";
-import type { RegisterStudioBridgeOptions, ResolvedSceneHandles, StudioInteractableLike } from "./bridge";
-import { EnvironmentEngine } from "./environment-engine";
-import { mergeSurfaceOverrides } from "./environment-presets";
-import { applyMaterialOverride, cloneMaterialValue, disposeMaterialValue, disposeObjectDeep, releaseResolvedTextures, TextureLibrary } from "./materials";
-import { normalizeModel, parseModel } from "./model-loader";
-import { CUSTOM_ID, INTERNAL, KEY, LABEL, type SceneIndex } from "./scene-index";
-import { STARTER_ASSETS } from "./starter-apparatus";
-import { mergeWaypoints } from "./manifest";
-import type { AssetRecord, CustomApparatusNode, ExistingNodeOverride, InteractableBinding, ScenePatchManifest, TransformData, WaypointPatch } from "./types";
+import type { RegisterStudioBridgeOptions, ResolvedSceneHandles, StudioInteractableLike } from "./bridge.js";
+import { EnvironmentEngine } from "./environment-engine.js";
+import { mergeSurfaceOverrides } from "./environment-presets.js";
+import { applyMaterialOverride, cloneMaterialValue, disposeMaterialValue, disposeObjectDeep, releaseResolvedTextures, TextureLibrary } from "./materials.js";
+import { normalizeModel, parseModel } from "./model-loader.js";
+import { CUSTOM_ID, INTERNAL, KEY, LABEL, type SceneIndex } from "./scene-index.js";
+import { STARTER_ASSETS } from "./starter-apparatus.js";
+import { mergeWaypoints } from "./manifest.js";
+import type { AssetRecord, CustomApparatusNode, ExistingNodeOverride, InteractableBinding, ScenePatchManifest, TransformData, WaypointPatch } from "./types.js";
 
 export interface PatchRunnerHost {
   handles: ResolvedSceneHandles;

@@ -15,8 +15,8 @@
  */
 
 import * as THREE from "three";
-import { createStarterApparatus, starterKindOf } from "./starter-apparatus";
-import type { AssetFormat, Vec3 } from "./types";
+import { createStarterApparatus, starterKindOf } from "./starter-apparatus.js";
+import type { AssetFormat, Vec3 } from "./types.js";
 
 export const MAX_SANE_DIMENSION = 4.0;
 export const AUTO_SCALE_TARGET = 0.5;

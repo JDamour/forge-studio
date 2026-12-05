@@ -6,7 +6,7 @@
  */
 
 import * as THREE from "three";
-import type { AssetRecord, InteractableCategory } from "./types";
+import type { AssetRecord, InteractableCategory } from "./types.js";
 
 export type StarterKind =
   | "erlenmeyer-flask"

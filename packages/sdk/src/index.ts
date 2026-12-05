@@ -1,7 +1,7 @@
 /**
- * @forge-studio/sdk — connect any three.js app to Forge Studio.
+ * forge-studio-sdk — connect any three.js app to Forge Studio.
  *
- *   import { registerStudioBridge } from "@forge-studio/sdk";
+ *   import { registerStudioBridge } from "forge-studio-sdk";
  *
  * This entry stays tiny: the editor runtime (OrbitControls, TransformControls,
  * loaders, patch runner) is code-split and only loaded with `?studio=1` or
@@ -22,6 +22,6 @@ export {
   type CustomInteractContext,
   type StudioBridge,
   type LabBridge,
-} from "./bridge";
-export { installAutoAttach, type AttachConfig } from "./attach";
-export type * from "./types";
+} from "./bridge.js";
+export { installAutoAttach, type AttachConfig } from "./attach.js";
+export type * from "./types.js";

@@ -8,7 +8,7 @@ The desktop app is the same Studio UI (`apps/studio`) inside a Tauri 2 shell
 | Export files | browser download | native **Save as…** dialog |
 | Save patch to a project folder | Vite dev API (`/api/studio/patches`) | native folder picker + Rust `write_file` |
 | List a project's patches | Vite dev API | Rust `list_patches` |
-| Zero-code attach (apps without `@forge-studio/sdk`) | dev-server proxy on `:4790` | injected natively, no proxy |
+| Zero-code attach (apps without `forge-studio-sdk`) | dev-server proxy on `:4790` | injected natively, no proxy |
 
 ## Run
 
@@ -31,7 +31,7 @@ created. It does nothing unless all of these hold:
   `<iframe>` that way only while **Zero-code attach** is switched on;
 - the frame URL has `?studio=1`.
 
-If the page calls `registerStudioBridge()` itself (it uses `@forge-studio/sdk`), the
+If the page calls `registerStudioBridge()` itself (it uses `forge-studio-sdk`), the
 attach script steps aside and the app's own bridge is used. That also applies to the
 web proxy.
 
@@ -40,7 +40,7 @@ cannot be framed by the desktop app. The web proxy strips those headers, so use
 `npm run dev` + attach for such pages.
 
 The attach bundle is embedded at compile time by `build.rs`. After changing
-`packages/sdk/src`, rebuild it (`npm run build:attach -w @forge-studio/sdk`, done
+`packages/sdk/src`, rebuild it (`npm run build:attach -w forge-studio-sdk`, done
 automatically by `desktop:dev` / `desktop:build`) before rebuilding the shell.
 
 ## Versions

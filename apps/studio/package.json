@@ -4,14 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "predev": "npm run build:attach -w @forge-studio/sdk",
+    "predev": "npm run build:attach -w forge-studio-sdk",
     "dev": "vite",
     "build": "tsc -p . && vite build",
     "preview": "vite preview",
     "tauri": "tauri"
   },
   "dependencies": {
-    "@forge-studio/sdk": "*",
+    "forge-studio-sdk": "*",
     "@radix-ui/react-dialog": "^1.1.6",
     "@radix-ui/react-dropdown-menu": "^2.1.6",
     "@radix-ui/react-switch": "^1.1.3",

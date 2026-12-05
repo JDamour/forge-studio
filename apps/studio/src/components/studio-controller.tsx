@@ -10,8 +10,8 @@
  */
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { connectToLabFrame, withTransfer, type StudioBridge } from "@forge-studio/sdk/bridge";
-import { CommandHistory, createSnapshotCommand, type HistoryState } from "@forge-studio/sdk/history";
+import { connectToLabFrame, withTransfer, type StudioBridge } from "forge-studio-sdk/bridge";
+import { CommandHistory, createSnapshotCommand, type HistoryState } from "forge-studio-sdk/history";
 import {
   createEmptyManifest,
   detectAssetFormat,
@@ -28,12 +28,12 @@ import {
   syncManifestAssets,
   touchManifest,
   validateManifest,
-} from "@forge-studio/sdk/manifest";
-import { disposeObjectDeep } from "@forge-studio/sdk/materials";
-import { disposeThumbnailRenderer, normalizeModel, parseModel, renderThumbnail } from "@forge-studio/sdk/model-loader";
-import { isStarterAssetId, STARTER_ASSETS } from "@forge-studio/sdk/starter-apparatus";
+} from "forge-studio-sdk/manifest";
+import { disposeObjectDeep } from "forge-studio-sdk/materials";
+import { disposeThumbnailRenderer, normalizeModel, parseModel, renderThumbnail } from "forge-studio-sdk/model-loader";
+import { isStarterAssetId, STARTER_ASSETS } from "forge-studio-sdk/starter-apparatus";
 import { ATTACH_FRAME_NAME, hasNativeAttach, startAttachProxy } from "@/lib/platform";
-import { deleteAsset as idbDeleteAsset, getAsset, isIndexedDbAvailable, listAssets, saveAsset, sha256Hex } from "@forge-studio/sdk/storage";
+import { deleteAsset as idbDeleteAsset, getAsset, isIndexedDbAvailable, listAssets, saveAsset, sha256Hex } from "forge-studio-sdk/storage";
 import type {
   AssetRecord,
   CustomApparatusNode,
@@ -49,12 +49,12 @@ import type {
   TransformData,
   Vec3,
   WaypointPatch,
-} from "@forge-studio/sdk/types";
+} from "forge-studio-sdk/types";
 
 /** Built-in targets shown in the Targets menu (recent URLs are appended at runtime). */
 export const TARGET_PRESETS: { url: string; label: string; hint: string }[] = [
   { url: "/sandbox.html", label: "Built-in sandbox", hint: "Empty room — build a scene from scratch" },
-  { url: "http://localhost:4781/", label: "Example three.js app", hint: "npm run dev:example (uses @forge-studio/sdk)" },
+  { url: "http://localhost:4781/", label: "Example three.js app", hint: "npm run dev:example (uses forge-studio-sdk)" },
 ];
 export const DEFAULT_TARGET = "/sandbox.html";
 

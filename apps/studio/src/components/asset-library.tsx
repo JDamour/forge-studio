@@ -1,10 +1,10 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { FlaskConical, Image as ImageIcon, Plus, Search, Sun, Trash2, Upload } from "lucide-react";
-import { disposeObjectDeep } from "@forge-studio/sdk/materials";
-import { renderThumbnail } from "@forge-studio/sdk/model-loader";
-import { STARTER_APPARATUS, createStarterApparatus, starterAssetId, type StarterKind } from "@forge-studio/sdk/starter-apparatus";
-import type { AssetRecord } from "@forge-studio/sdk/types";
+import { disposeObjectDeep } from "forge-studio-sdk/materials";
+import { renderThumbnail } from "forge-studio-sdk/model-loader";
+import { STARTER_APPARATUS, createStarterApparatus, starterAssetId, type StarterKind } from "forge-studio-sdk/starter-apparatus";
+import type { AssetRecord } from "forge-studio-sdk/types";
 import { cn } from "@/lib/utils";
 import { formatBytes, useStudio } from "./studio-controller";
 

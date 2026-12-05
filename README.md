@@ -9,6 +9,7 @@ Runs in the browser and as a desktop app (Tauri, Windows / macOS / Linux).
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-cyan.svg)](LICENSE)
 [![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa.svg)](https://github.com/sponsors/JDamour)
+[![npm](https://img.shields.io/npm/v/forge-studio-sdk)](https://www.npmjs.com/package/forge-studio-sdk)
 [![Release](https://img.shields.io/github/v/release/JDamour/forge-studio)](https://github.com/JDamour/forge-studio/releases/latest)
 
 ![Forge Studio demo: adding starter models to a lab bench, moving a flask with the gizmo, restyling its material, switching to the Dark Cyber environment and entering Playtest](docs/screenshots/demo.gif)
@@ -68,8 +69,12 @@ npm run desktop:dev
 
 ## Connect your own app
 
+```sh
+npm install forge-studio-sdk three
+```
+
 ```ts
-import { registerStudioBridge } from "@forge-studio/sdk";
+import { registerStudioBridge } from "forge-studio-sdk";
 
 const stopStudio = registerStudioBridge({
   labId: "my-three-app",
@@ -81,14 +86,14 @@ Without `?studio=1` or `?patch=<id>` in the URL this is a no-op, so your app
 behaves exactly as before. The editor runtime is only loaded when Forge Studio
 frames the page.
 
-No access to the app's code? Run `npm run attach -- http://localhost:5173`
+No access to the app's code? Run `npx forge-attach http://localhost:5173/`
 and open the printed URL in the Studio, or switch on **Zero-code attach**.
 
 ## Repository layout
 
 | Path | What |
 |---|---|
-| `packages/sdk` | `@forge-studio/sdk`: bridge, editor runtime, patch runner, loaders, exporters, attach script |
+| `packages/sdk` | `forge-studio-sdk`: bridge, editor runtime, patch runner, loaders, exporters, attach script |
 | `apps/studio` | The Studio UI (React + Vite) and its Tauri desktop shell (`src-tauri`) |
 | `examples/vanilla-three` | A plain three.js app wired to the Studio |
 | `docs/` | [Specification](docs/SPEC.md) and [desktop notes](docs/DESKTOP.md) |

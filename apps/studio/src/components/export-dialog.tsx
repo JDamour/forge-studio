@@ -2,9 +2,9 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Box, Code2, Copy, Download, FileJson, FileUp, FolderOpen, HardDriveDownload, Package, X } from "lucide-react";
-import { binaryAssets, buildBundle, exportFileNames, generatePatchTypeScript, readPatchFile } from "@forge-studio/sdk/exporters";
-import { serializeManifest } from "@forge-studio/sdk/manifest";
-import { getAsset, isIndexedDbAvailable, saveAsset } from "@forge-studio/sdk/storage";
+import { binaryAssets, buildBundle, exportFileNames, generatePatchTypeScript, readPatchFile } from "forge-studio-sdk/exporters";
+import { serializeManifest } from "forge-studio-sdk/manifest";
+import { getAsset, isIndexedDbAvailable, saveAsset } from "forge-studio-sdk/storage";
 import { canWriteProject, defaultProjectRoot, isDesktop, listProjectPatches, pickFolder, saveFile, writePatchToProject, type ProjectPatchSummary } from "@/lib/platform";
 import { formatBytes, targetKey, useStudio } from "./studio-controller";
 

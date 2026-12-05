@@ -1,7 +1,7 @@
 
 import { useMemo, useState, type ReactNode } from "react";
 import { Box, ChevronDown, ChevronRight, Eye, EyeOff, Lightbulb, Lock, LockOpen, MapPin, Package, Search, Shapes, Sparkles, Trash2, Undo2 } from "lucide-react";
-import type { SceneNodeKind, SceneTreeNode } from "@forge-studio/sdk/types";
+import type { SceneNodeKind, SceneTreeNode } from "forge-studio-sdk/types";
 import { cn } from "@/lib/utils";
 import { useStudio } from "./studio-controller";
 

@@ -1,8 +1,8 @@
 
 import { useRef } from "react";
 import { Check, RotateCcw, Upload } from "lucide-react";
-import { applyEnvironmentPreset, ENVIRONMENT_PRESETS } from "@forge-studio/sdk/environment-presets";
-import type { EnvironmentPatch, MaterialOverride, RoomSurfaceId, RoomSurfaces, ToneMappingId } from "@forge-studio/sdk/types";
+import { applyEnvironmentPreset, ENVIRONMENT_PRESETS } from "forge-studio-sdk/environment-presets";
+import type { EnvironmentPatch, MaterialOverride, RoomSurfaceId, RoomSurfaces, ToneMappingId } from "forge-studio-sdk/types";
 import { cn } from "@/lib/utils";
 import { currentEnvironment, updateEnvironment } from "./environment-actions";
 import { ColorRow, EmptyState, Row, Section, SelectRow, SliderRow, ToggleRow, NumberInput } from "./inspector-fields";

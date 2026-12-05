@@ -5,9 +5,9 @@
  * Everything is scoped under `[data-forge-studio-ui]` and removed on close.
  */
 
-import type { CustomInteractContext } from "./bridge";
-import { CHEMICALS } from "./chemicals";
-import type { InteractableBinding } from "./types";
+import type { CustomInteractContext } from "./bridge.js";
+import { CHEMICALS } from "./chemicals.js";
+import type { InteractableBinding } from "./types.js";
 
 const STYLE_ID = "forge-studio-interaction-style";
 const CSS = `

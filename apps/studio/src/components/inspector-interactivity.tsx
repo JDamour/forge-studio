@@ -1,8 +1,8 @@
 
 import { Gamepad2, Plus, Trash2 } from "lucide-react";
-import { CHEMICALS } from "@forge-studio/sdk/chemicals";
-import { defaultBinding } from "@forge-studio/sdk/manifest";
-import type { CustomApparatusNode, InteractableBinding, InteractableCategory, InteractionAction, InteractionActionType, QuizOption } from "@forge-studio/sdk/types";
+import { CHEMICALS } from "forge-studio-sdk/chemicals";
+import { defaultBinding } from "forge-studio-sdk/manifest";
+import type { CustomApparatusNode, InteractableBinding, InteractableCategory, InteractionAction, InteractionActionType, QuizOption } from "forge-studio-sdk/types";
 import { EmptyState, NumberInput, Row, Section, SelectRow, TextRow, ToggleRow } from "./inspector-fields";
 import { useStudio } from "./studio-controller";
 

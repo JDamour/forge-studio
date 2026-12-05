@@ -8,7 +8,7 @@
  *   2. Each renderer's render() is wrapped once to learn which (scene, camera)
  *      pair is the main view: the PerspectiveCamera scene with the most objects.
  *   3. After a short settle period the bridge is registered with those handles,
- *      unless the page registered its own bridge (@forge-studio/sdk) by then: the
+ *      unless the page registered its own bridge (forge-studio-sdk) by then: the
  *      cooperative bridge knows the app better, so attach steps aside.
  *
  * Injected by the dev-server attach proxy (web) or by the desktop shell, which
@@ -19,7 +19,7 @@
  */
 
 import type * as THREE from "three";
-import { pageHasStudioBridge, readStudioUrlFlags, registerStudioBridge, type RegisterStudioBridgeOptions } from "./bridge";
+import { pageHasStudioBridge, readStudioUrlFlags, registerStudioBridge, type RegisterStudioBridgeOptions } from "./bridge.js";
 
 export interface AttachConfig {
   labId?: string;

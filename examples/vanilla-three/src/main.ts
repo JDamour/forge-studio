@@ -11,7 +11,7 @@
 
 import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
-import { registerStudioBridge, type StudioInteractableLike } from "@forge-studio/sdk";
+import { registerStudioBridge, type StudioInteractableLike } from "forge-studio-sdk";
 
 const host = document.getElementById("app")!;
 const renderer = new THREE.WebGLRenderer({ antialias: true });

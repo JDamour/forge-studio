@@ -25,14 +25,14 @@ import {
   type ResolvedStudioOptions,
   type StudioUrlFlags,
   type StudioWaypointLike,
-} from "./bridge";
-import { createEmptyManifest } from "./manifest";
-import { summarizeMaterial } from "./materials";
-import { PatchRunner, readTransform, writeTransform } from "./patch-runner";
-import { CUSTOM_ID, CUSTOM_LIGHT_ID, INTERNAL, isInternal, KEY, labelFor, markInternal, PICK_KEY, SceneIndex } from "./scene-index";
-import { getAsset, getPatch } from "./storage";
-import { setDracoDecoderPath } from "./model-loader";
-import { showDefaultInteraction } from "./default-interactions";
+} from "./bridge.js";
+import { createEmptyManifest } from "./manifest.js";
+import { summarizeMaterial } from "./materials.js";
+import { PatchRunner, readTransform, writeTransform } from "./patch-runner.js";
+import { CUSTOM_ID, CUSTOM_LIGHT_ID, INTERNAL, isInternal, KEY, labelFor, markInternal, PICK_KEY, SceneIndex } from "./scene-index.js";
+import { getAsset, getPatch } from "./storage.js";
+import { setDracoDecoderPath } from "./model-loader.js";
+import { showDefaultInteraction } from "./default-interactions.js";
 import {
   HANDSHAKE_CONNECT,
   HANDSHAKE_HELLO,
@@ -51,8 +51,8 @@ import {
   type TransformData,
   type Vec3,
   type WaypointPatch,
-} from "./types";
-import { validateManifest } from "./manifest";
+} from "./types.js";
+import { validateManifest } from "./manifest.js";
 
 const round = (n: number) => Math.round(n * 10000) / 10000;
 const v3 = (v: THREE.Vector3): Vec3 => [round(v.x), round(v.y), round(v.z)];

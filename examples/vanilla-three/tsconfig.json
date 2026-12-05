@@ -4,8 +4,8 @@
     "types": ["vite/client"],
     "baseUrl": ".",
     "paths": {
-      "@forge-studio/sdk": ["../../packages/sdk/src/index.ts"],
-      "@forge-studio/sdk/*": ["../../packages/sdk/src/*"]
+      "forge-studio-sdk": ["../../packages/sdk/src/index.ts"],
+      "forge-studio-sdk/*": ["../../packages/sdk/src/*"]
     }
   },
   "include": ["src"]

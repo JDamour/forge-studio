@@ -1,8 +1,8 @@
 
 import { useEffect } from "react";
-import { defaultEnvironment, defaultLighting, isNeutralLighting } from "@forge-studio/sdk/environment-presets";
-import { diffWaypoints, mergeWaypoints } from "@forge-studio/sdk/manifest";
-import type { EnvironmentPatch, LightingPatch } from "@forge-studio/sdk/types";
+import { defaultEnvironment, defaultLighting, isNeutralLighting } from "forge-studio-sdk/environment-presets";
+import { diffWaypoints, mergeWaypoints } from "forge-studio-sdk/manifest";
+import type { EnvironmentPatch, LightingPatch } from "forge-studio-sdk/types";
 import type { StudioController } from "./studio-controller";
 
 /** The lab's own look (reported by the runtime) or the lab-safety default. */

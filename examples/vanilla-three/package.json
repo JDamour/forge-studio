@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@forge-studio/sdk": "*",
+    "forge-studio-sdk": "*",
     "three": "^0.184.0"
   },
   "devDependencies": {

@@ -7,8 +7,8 @@
  */
 
 import * as THREE from "three";
-import type { SceneNodeKind, SceneTreeNode } from "./types";
-import type { StudioInteractableLike } from "./bridge";
+import type { SceneNodeKind, SceneTreeNode } from "./types.js";
+import type { StudioInteractableLike } from "./bridge.js";
 
 export const KEY = "studioKey";
 export const LABEL = "studioLabel";

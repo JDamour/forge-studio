@@ -2,7 +2,7 @@ import * as THREE from "three";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 // The editor runtime needs a real DOM; these tests only cover who registers a bridge.
-vi.mock("../src/runtime-controller", () => ({ startStudioRuntime: vi.fn(() => () => {}) }));
+vi.mock("../src/runtime-controller.js", () => ({ startStudioRuntime: vi.fn(() => () => {}) }));
 
 import { installAutoAttach } from "../src/attach";
 import { pageHasStudioBridge, registerStudioBridge } from "../src/bridge";
@@ -80,7 +80,7 @@ describe("zero-code attach", () => {
     stubPage("?studio=1");
     installAutoAttach({ settleMs: 100 });
     const { renderer, original } = renderFrames(1);
-    registerStudioBridge({ labId: "app", handles: {} as never }); // the app's own @forge-studio/sdk
+    registerStudioBridge({ labId: "app", handles: {} as never }); // the app's own forge-studio-sdk
     vi.advanceTimersByTime(150);
     expect(win.__forgeStudioAttach!.attached()).toBe(false);
     expect(win.__forgeStudioAttach!.deferred()).toBe(true);

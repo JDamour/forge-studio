@@ -15,7 +15,7 @@ import type {
   RoomSurfaceId,
   RoomSurfaces,
   Vec3,
-} from "./types";
+} from "./types.js";
 
 /** Lab-safety look (also the fallback when a lab does not report its own baseline). */
 export function defaultEnvironment(): EnvironmentPatch {

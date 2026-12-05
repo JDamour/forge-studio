@@ -1,9 +1,9 @@
 
 import { Eye, EyeOff, Lightbulb, Plus, RotateCcw, Trash2 } from "lucide-react";
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
-import { LIGHT_TYPE_LABELS, makeLightConfig, PRESET_LIGHT_PREFIX } from "@forge-studio/sdk/environment-presets";
-import { makeId } from "@forge-studio/sdk/manifest";
-import type { BaseLightInfo, LightConfig, LightType, Vec3 } from "@forge-studio/sdk/types";
+import { LIGHT_TYPE_LABELS, makeLightConfig, PRESET_LIGHT_PREFIX } from "forge-studio-sdk/environment-presets";
+import { makeId } from "forge-studio-sdk/manifest";
+import type { BaseLightInfo, LightConfig, LightType, Vec3 } from "forge-studio-sdk/types";
 import { cn } from "@/lib/utils";
 import { updateLighting } from "./environment-actions";
 import { ColorRow, EmptyState, NumberInput, Row, Section, SliderRow, TextRow, ToggleRow, Vec3Input } from "./inspector-fields";

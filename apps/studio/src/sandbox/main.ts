@@ -2,12 +2,12 @@
  * Built-in sandbox: an empty, well-lit room the Studio can edit when you have
  * no app of your own yet (build a scene from the asset library, then export
  * GLB / TypeScript / a patch). It is also the reference integration of
- * @forge-studio/sdk: handles, waypoints, quick travel and brightness hooks.
+ * forge-studio-sdk: handles, waypoints, quick travel and brightness hooks.
  */
 
 import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
-import { registerStudioBridge, type StudioWaypointLike } from "@forge-studio/sdk";
+import { registerStudioBridge, type StudioWaypointLike } from "forge-studio-sdk";
 
 const app = document.getElementById("app")!;
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: false });

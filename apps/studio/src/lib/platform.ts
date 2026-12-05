@@ -8,8 +8,8 @@
  *   desktop      native save / folder dialogs; writes via Rust commands
  */
 
-import { serializeManifest } from "@forge-studio/sdk/manifest";
-import type { AssetRecord, ScenePatchManifest } from "@forge-studio/sdk/types";
+import { serializeManifest } from "forge-studio-sdk/manifest";
+import type { AssetRecord, ScenePatchManifest } from "forge-studio-sdk/types";
 
 export function isDesktop(): boolean {
   return typeof window !== "undefined" && "__TAURI_INTERNALS__" in window;
@@ -131,7 +131,7 @@ export async function writePatchToProject(
     const sep = root.includes("\\") ? "\\" : "/";
     const dir = `${root.replace(/[\/]+$/, "")}${sep}${manifest.id}`;
     for (const { record, blob } of assets) {
-      const { assetExtension } = await import("@forge-studio/sdk/manifest");
+      const { assetExtension } = await import("forge-studio-sdk/manifest");
       await invoke("write_file", new Uint8Array(await blob.arrayBuffer()), { headers: { "x-path": encodeURIComponent(`${dir}${sep}assets${sep}${record.id}.${assetExtension(record)}`) } });
     }
     const path = `${dir}${sep}manifest.json`;

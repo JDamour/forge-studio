@@ -11,9 +11,9 @@ fn main() {
 
     let script = fs::read_to_string(&attach).unwrap_or_else(|_| {
         println!(
-            "cargo:warning=packages/sdk/dist/forge-attach.js not found: run `npm run build:attach -w @forge-studio/sdk`. Zero-code attach is disabled in this build."
+            "cargo:warning=packages/sdk/dist/forge-attach.js not found: run `npm run build:attach -w forge-studio-sdk`. Zero-code attach is disabled in this build."
         );
-        "console.warn('[Forge Studio] this desktop build has no attach script: run `npm run build:attach -w @forge-studio/sdk` and rebuild.');".to_string()
+        "console.warn('[Forge Studio] this desktop build has no attach script: run `npm run build:attach -w forge-studio-sdk` and rebuild.');".to_string()
     });
     let out = PathBuf::from(env::var("OUT_DIR").expect("OUT_DIR")).join("forge-attach.js");
     fs::write(out, script).expect("write embedded attach script");

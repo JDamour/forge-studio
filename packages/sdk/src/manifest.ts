@@ -14,7 +14,7 @@ import {
   type TransformData,
   type Vec3,
   type WaypointPatch,
-} from "./types";
+} from "./types.js";
 
 export function makeId(prefix: string): string {
   const rand =

@@ -1,8 +1,8 @@
 
 import { useState } from "react";
 import { AlertTriangle, Check, Copy, Loader2, Plug, ShieldAlert } from "lucide-react";
-import { EXTERNAL_SDK_SNIPPET } from "@forge-studio/sdk/bridge";
-import type { CameraPreset } from "@forge-studio/sdk/types";
+import { EXTERNAL_SDK_SNIPPET } from "forge-studio-sdk/bridge";
+import type { CameraPreset } from "forge-studio-sdk/types";
 import { cn } from "@/lib/utils";
 import { useStudio } from "./studio-controller";
 
@@ -86,7 +86,7 @@ export function StudioViewport() {
                       ? "Zero-code attach found no rendering three.js scene (it must call WebGLRenderer.render with a PerspectiveCamera), or the page refused to be framed (X-Frame-Options / CSP frame-ancestors)."
                       : "The attach proxy framed the page but found no rendering three.js scene (it must call WebGLRenderer.render with a PerspectiveCamera), or the page failed to load through the proxy."
                     : crossOrigin
-                      ? `It is served from ${s.resolved?.pageUrl.origin}. Either add @forge-studio/sdk to the app (below), or switch on zero-code attach to edit it without code changes.`
+                      ? `It is served from ${s.resolved?.pageUrl.origin}. Either add forge-studio-sdk to the app (below), or switch on zero-code attach to edit it without code changes.`
                       : "The page loaded but did not call registerStudioBridge()."}
                 </p>
                 {crossOrigin && !s.resolved?.attached && (

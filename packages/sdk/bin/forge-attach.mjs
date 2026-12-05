@@ -22,7 +22,7 @@ if (!target || !/^https?:\/\//.test(target)) {
   process.exit(target ? 1 : 0);
 }
 if (!existsSync(DEFAULT_ATTACH_FILE)) {
-  console.warn("! dist/forge-attach.js is missing — run `npm run build:attach -w @forge-studio/sdk` first.");
+  console.warn("! dist/forge-attach.js is missing — run `npm run build:attach -w forge-studio-sdk` first.");
 }
 const proxy = createAttachProxy({ target, port, host, studioOrigins: studio ? [studio] : [] });
 const base = await proxy.listen(port);
