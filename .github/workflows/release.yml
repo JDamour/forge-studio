@@ -108,7 +108,7 @@ jobs:
           mkdir -p out
           find apps/studio/src-tauri/target -path '*/release/bundle/*' -type f \
             \( -name '*.dmg' -o -name '*.deb' -o -name '*.rpm' -o -name '*.AppImage' -o -name '*-setup.exe' -o -name '*.msi' \) \
-            -print0 | while IFS= read -r -d '' f; do
+            ! -name 'linuxdeploy*' -print0 | while IFS= read -r -d '' f; do
               cp "$f" "out/$(basename "$f" | sed 's/ /-/g')"
             done
           cd out

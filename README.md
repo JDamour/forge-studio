@@ -25,10 +25,20 @@ Runs in the browser and as a desktop app (Tauri, Windows / macOS / Linux).
 
 ## Download
 
-Desktop installers for Windows are on the
-**[latest release](https://github.com/JDamour/forge-studio/releases/latest)**:
-`Forge-Studio_x.y.z_x64-setup.exe` (NSIS) or `Forge-Studio_x.y.z_x64_en-US.msi`.
-For macOS and Linux, build from source with `npm run desktop:build`.
+Grab an installer from the **[latest release](https://github.com/JDamour/forge-studio/releases/latest)**:
+
+| Platform | File |
+|---|---|
+| Windows (x64) | `Forge-Studio_x.y.z_x64-setup.exe` or `…_x64_en-US.msi` |
+| macOS, Apple Silicon | `Forge-Studio_x.y.z_aarch64.dmg` |
+| macOS, Intel | `Forge-Studio_x.y.z_x64.dmg` |
+| Linux (x86_64) | `.AppImage` (any distro), `.deb` (Debian / Ubuntu) or `.rpm` (Fedora / openSUSE) |
+
+The builds are not code-signed yet, so the first launch shows a warning. On Windows, click **More info → Run anyway**.
+On macOS, right-click the app → **Open** (or run `xattr -cr "/Applications/Forge Studio.app"`).
+Each platform has a `SHA256SUMS-*.txt` file for checking downloads.
+
+Releases are built by [`.github/workflows/release.yml`](.github/workflows/release.yml) whenever a `v*` tag is pushed.
 
 ## Features
 
